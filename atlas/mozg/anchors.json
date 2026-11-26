@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "id": "mozg",
+  "resolution": [
+    1200,
+    1100
+  ],
+  "views": {
+    "side": {
+      "images": {
+        "rest": "side_rest.webp",
+        "sprint": "side_sprint.webp"
+      },
+      "anchors": {
+        "motor_cortex": [
+          0.399,
+          0.319
+        ],
+        "sensory_cortex": [
+          0.5039,
+          0.2758
+        ],
+        "prefrontal": [
+          0.2695,
+          0.2504
+        ],
+        "visual_cortex": [
+          0.8457,
+          0.4837
+        ],
+        "cerebellum": [
+          0.6846,
+          0.7152
+        ],
+        "brainstem": [
+          0.5499,
+          0.7951
+        ]
+      },
+      "anchors3d": {
+        "motor_cortex": [
+          0.06009,
+          -0.01001,
+          1.6501
+        ],
+        "sensory_cortex": [
+          0.06569,
+          0.00951,
+          1.65747
+        ],
+        "prefrontal": [
+          0.05146,
+          -0.03412,
+          1.66181
+        ],
+        "visual_cortex": [
+          0.04983,
+          0.07313,
+          1.62199
+        ],
+        "cerebellum": [
+          0.04913,
+          0.04313,
+          1.5825
+        ],
+        "brainstem": [
+          0.01266,
+          0.01806,
+          1.56887
+        ]
+      },
+      "bbox": [
+        0.0146,
+        0.0287,
+        0.9854,
+        0.9713
+      ],
+      "camera": {
+        "direction": "side",
+        "center": [
+          0.0,
+          0.00878,
+          1.61922
+        ],
+        "right": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "orthoScale": 0.18612
+      }
+    },
+    "detail": {
+      "images": {
+        "rest": "detail_rest.webp",
+        "sprint": "detail_sprint.webp"
+      },
+      "anchors": {
+        "paracentral": [
+          0.6481,
+          0.1014
+        ],
+        "corpus_callosum": [
+          0.4277,
+          0.3443
+        ],
+        "thalamus": [
+          0.4793,
+          0.4579
+        ],
+        "basal_ganglia": [
+          0.3801,
+          0.4746
+        ],
+        "hypothalamus": [
+          0.3779,
+          0.5196
+        ],
+        "midbrain": [
+          0.5208,
+          0.5478
+        ],
+        "pons": [
+          0.5323,
+          0.6891
+        ],
+        "medulla": [
+          0.5924,
+          0.8381
+        ],
+        "vermis": [
+          0.7494,
+          0.6662
+        ]
+      },
+      "anchors3d": {
+        "paracentral": [
+          -9e-05,
+          0.03636,
+          1.68723
+        ],
+        "corpus_callosum": [
+          0.0,
+          -0.00468,
+          1.64579
+        ],
+        "thalamus": [
+          -0.00061,
+          0.00492,
+          1.62639
+        ],
+        "basal_ganglia": [
+          -0.0126,
+          -0.01353,
+          1.62355
+        ],
+        "hypothalamus": [
+          0.0,
+          -0.01395,
+          1.61588
+        ],
+        "midbrain": [
+          -2e-05,
+          0.01266,
+          1.61106
+        ],
+        "pons": [
+          4e-05,
+          0.0148,
+          1.58695
+        ],
+        "medulla": [
+          -1e-05,
+          0.02598,
+          1.56154
+        ],
+        "vermis": [
+          0.0,
+          0.0552,
+          1.59086
+        ]
+      },
+      "bbox": [
+        0.0146,
+        0.0287,
+        0.9854,
+        0.9713
+      ],
+      "camera": {
+        "direction": "side",
+        "center": [
+          0.0,
+          0.00878,
+          1.61922
+        ],
+        "right": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "orthoScale": 0.18612
+      }
+    }
+  }
+}
